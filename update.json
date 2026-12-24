@@ -2,9 +2,9 @@
   "manifest_version": 1,
   "key_id": "key-2026-01",
   "channel": "admin",
-  "sequence": 5,
-  "published_at": "2026-12-24T00:57:41.603125Z",
-  "expires_at": "2027-01-23T00:57:41.603125Z",
+  "sequence": 6,
+  "published_at": "2026-12-24T14:14:08.559203Z",
+  "expires_at": "2027-01-23T14:14:08.559203Z",
   "app": {
     "version": "1.6.2",
     "min_db_version": "1.0.0"
@@ -17,9 +17,9 @@
   "platforms": {
     "windows": {
       "url": "https://github.com/AXVGFH/posrix-updates/releases/download/v1.6.2/updater_1.6.2.exe",
-      "sha256": "d151518c170616ea6b0b5bdb98898778c3c1dbc8e9f7b7cb3e3e76f9770c8b13",
-      "size": 77027290
+      "sha256": "c73dafcf973dcfc868c26081ab1a2c14e556da0d8f054b4a2d1a811e1973751d",
+      "size": 77035317
     }
   },
-  "notes": "إصلاح ويندوز للمسؤول"
+  "notes": "تفعيل نظام التحديث الموقّع"
 }
