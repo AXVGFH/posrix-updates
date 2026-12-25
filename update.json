@@ -2,11 +2,11 @@
   "manifest_version": 1,
   "key_id": "key-2026-01",
   "channel": "admin",
-  "sequence": 11,
-  "published_at": "2026-12-25T13:24:33.661252Z",
-  "expires_at": "2027-01-24T13:24:33.661252Z",
+  "sequence": 12,
+  "published_at": "2026-12-25T17:24:06.030227Z",
+  "expires_at": "2027-01-24T17:24:06.030227Z",
   "app": {
-    "version": "1.6.9",
+    "version": "1.7.0",
     "min_db_version": "1.0.0"
   },
   "db": {
@@ -16,9 +16,9 @@
   },
   "platforms": {
     "windows": {
-      "url": "https://github.com/AXVGFH/posrix-updates/releases/download/v1.6.9/updater_1.6.9.exe",
-      "sha256": "a5a143b49106f30dff44a24f623fe89ba0586ac6ae029942bd5a1e7fbec12e14",
-      "size": 77072521
+      "url": "https://github.com/AXVGFH/posrix-updates/releases/download/v1.7.0/updater_1.7.0.exe",
+      "sha256": "043efb19651a2d314f818e5f10575246789e606cf1d7a44ef2bd6350c53931ce",
+      "size": 77074843
     }
   },
   "notes": "اختبار نظام التحديث"
