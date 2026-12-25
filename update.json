@@ -2,7 +2,7 @@
   "manifest_version": 1,
   "key_id": "key-2026-01",
   "channel": "admin",
-  "sequence": 14,
+  "sequence": 13,
   "published_at": "2026-12-25T18:42:12.342283Z",
   "expires_at": "2027-01-24T18:42:12.342283Z",
   "app": {
