@@ -2,20 +2,20 @@
   "manifest_version": 1,
   "key_id": "key-2026-01",
   "channel": "admin",
-  "sequence": 14,
-  "published_at": "2026-12-26T09:28:26.143540Z",
-  "expires_at": "2027-01-25T09:28:26.143540Z",
+  "sequence": 15,
+  "published_at": "2026-12-26T15:26:25.866650Z",
+  "expires_at": "2027-01-25T15:26:25.866650Z",
   "app": {
     "version": "1.7.1",
     "min_db_version": "1.0.0"
   },
   "db": {
-    "version": "1.7.2",
+    "version": "1.7.6",
     "min_app_version": "1.0.0",
     "migration": {
-      "url": "https://raw.githubusercontent.com/AXVGFH/posrix-updates/main/migrations\\update_v1.7.2.sql",
-      "sha256": "d1cf7a096d66264f4256d1ebaeeef4ee53aa29ba4bafd13f47885d87de82dbd9",
-      "size": 366
+      "url": "https://raw.githubusercontent.com/AXVGFH/posrix-updates/main/migrations\\update_v1.7.6.sql",
+      "sha256": "afddafe0c66a43451e4a6b28e67be820d2a51546d32ccc0b167cc982fd6c2d5f",
+      "size": 258
     }
   },
   "platforms": {
@@ -25,5 +25,5 @@
       "size": 77066627
     }
   },
-  "notes": "ترحيل اختباري: جدول update_smoke_test"
+  "notes": "اختبار Rollback: خطأ متعمّد في نهاية السكربت"
 }
