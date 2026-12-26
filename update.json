@@ -2,17 +2,21 @@
   "manifest_version": 1,
   "key_id": "key-2026-01",
   "channel": "admin",
-  "sequence": 13,
-  "published_at": "2026-12-25T18:42:12.342283Z",
-  "expires_at": "2027-01-24T18:42:12.342283Z",
+  "sequence": 14,
+  "published_at": "2026-12-26T09:28:26.143540Z",
+  "expires_at": "2027-01-25T09:28:26.143540Z",
   "app": {
     "version": "1.7.1",
     "min_db_version": "1.0.0"
   },
   "db": {
-    "version": "1.0.1",
+    "version": "1.7.2",
     "min_app_version": "1.0.0",
-    "migration": null
+    "migration": {
+      "url": "https://raw.githubusercontent.com/AXVGFH/posrix-updates/main/migrations\\update_v1.7.2.sql",
+      "sha256": "d1cf7a096d66264f4256d1ebaeeef4ee53aa29ba4bafd13f47885d87de82dbd9",
+      "size": 366
+    }
   },
   "platforms": {
     "windows": {
@@ -21,5 +25,5 @@
       "size": 77066627
     }
   },
-  "notes": "اختبار نظام التحديث"
+  "notes": "ترحيل اختباري: جدول update_smoke_test"
 }
